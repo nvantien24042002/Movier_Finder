@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://cdn-icons-png.flaticon.com/512/4221/4221419.png"
+    />
+    <title>Movie Finder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎬 MovieFinder</h1>
+      <div class="search-box">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search for movies..."
+        />
+        <button id="search-btn">Search</button>
+      </div>
+    </header>
+
+    <main id="movie-grid" class="movie-grid">
+      <div class="welcome-msg">Search for a movie to see results...</div>
+    </main>
+    <div id="movie-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div id="modal-details"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
